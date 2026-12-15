@@ -9,21 +9,15 @@
 </div>
 
 <p align="center">
-  <svg width="128" height="28" viewBox="0 0 128 28" xmlns="http://www.w3.org/2000/svg"><rect width="52" height="28" rx="5" fill="#1a1a1f"/><rect x="52" width="76" height="28" rx="5" fill="#8b5cf6"/><rect x="52" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="26" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Tauri</text><text x="90" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">2.x</text></svg>
-  <svg width="132" height="28" viewBox="0 0 132 28" xmlns="http://www.w3.org/2000/svg"><rect width="52" height="28" rx="5" fill="#1a1a1f"/><rect x="52" width="80" height="28" rx="5" fill="#e94560"/><rect x="52" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="26" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Rust</text><text x="92" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">2021</text></svg>
-  <svg width="210" height="28" viewBox="0 0 210 28" xmlns="http://www.w3.org/2000/svg"><rect width="76" height="28" rx="5" fill="#1a1a1f"/><rect x="76" width="134" height="28" rx="5" fill="#28c840"/><rect x="76" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="38" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Platforms</text><text x="143" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Win · Linux · macOS</text></svg>
+  <img src="https://img.shields.io/badge/Tauri-2.x-8b5cf6?labelColor=1a1a1f" alt="Tauri">
+  <img src="https://img.shields.io/badge/Rust-2021-e94560?labelColor=1a1a1f" alt="Rust">
+  <img src="https://img.shields.io/badge/Platforms-Win%2FLin%2Fmac-28c840?labelColor=1a1a1f" alt="Platforms">
 </p>
 
 <p align="center">
-  <a href="https://clashssd.github.io/uni-hub.github.io/" target="_blank">
-    <svg width="200" height="28" viewBox="0 0 200 28" xmlns="http://www.w3.org/2000/svg"><rect width="52" height="28" rx="5" fill="#1a1a1f"/><rect x="52" width="148" height="28" rx="5" fill="#22d3ee"/><rect x="52" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="26" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Site</text><text x="126" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">clashssd.github.io</text></svg>
-  </a>
-  <a href="https://github.com/clashssd/uni-hub/releases" target="_blank">
-    <svg width="140" height="28" viewBox="0 0 140 28" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="28" rx="5" fill="#1a1a1f"/><rect x="64" width="76" height="28" rx="5" fill="#e94560"/><rect x="64" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="32" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Release</text><text x="102" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">v0.1.0</text></svg>
-  </a>
-  <a href="https://discord.com/users/clushssd" target="_blank">
-    <svg width="164" height="28" viewBox="0 0 164 28" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="28" rx="5" fill="#1a1a1f"/><rect x="60" width="104" height="28" rx="5" fill="#5865f2"/><rect x="60" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="30" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Discord</text><text x="112" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">clushssd</text></svg>
-  </a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/Site-Visit-22d3ee?labelColor=1a1a1f" alt="Site"></a>
+  <a href="https://github.com/clashssd/uni-hub/releases"><img src="https://img.shields.io/badge/Release-v0.1.0-e94560?labelColor=1a1a1f" alt="Release"></a>
+  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=1a1a1f" alt="Discord"></a>
 </p>
 
 ---
@@ -35,10 +29,10 @@
 > and a vanilla-JS web UI.
 
 <p align="center">
-  <svg width="164" height="26" viewBox="0 0 164 26" xmlns="http://www.w3.org/2000/svg"><rect width="104" height="26" rx="4" fill="#101013"/><rect x="104" width="60" height="26" rx="4" fill="#06b6d4"/><rect x="104" width="1" height="26" fill="rgba(0,0,0,.25)"/><text x="52" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#a1a1aa" text-anchor="middle">20 theme presets</text><text x="134" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">20</text></svg>
-  <svg width="172" height="26" viewBox="0 0 172 26" xmlns="http://www.w3.org/2000/svg"><rect width="112" height="26" rx="4" fill="#101013"/><rect x="112" width="60" height="26" rx="4" fill="#34d399"/><rect x="112" width="1" height="26" fill="rgba(0,0,0,.25)"/><text x="56" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#a1a1aa" text-anchor="middle">8 icon packs</text><text x="142" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">8</text></svg>
-  <svg width="216" height="26" viewBox="0 0 216 26" xmlns="http://www.w3.org/2000/svg"><rect width="156" height="26" rx="4" fill="#101013"/><rect x="156" width="60" height="26" rx="4" fill="#f97316"/><rect x="156" width="1" height="26" fill="rgba(0,0,0,.25)"/><text x="78" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#a1a1aa" text-anchor="middle">OS-aware marketplace</text><text x="186" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">Live</text></svg>
-  <svg width="196" height="26" viewBox="0 0 196 26" xmlns="http://www.w3.org/2000/svg"><rect width="136" height="26" rx="4" fill="#101013"/><rect x="136" width="60" height="26" rx="4" fill="#8b5cf6"/><rect x="136" width="1" height="26" fill="rgba(0,0,0,.25)"/><text x="68" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#a1a1aa" text-anchor="middle">Custom window chrome</text><text x="166" y="16" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">Mac</text></svg>
+  <img src="https://img.shields.io/badge/Themes-20-06b6d4?labelColor=101013" alt="Themes">
+  <img src="https://img.shields.io/badge/Icon%20Packs-8-34d399?labelColor=101013" alt="Icon Packs">
+  <img src="https://img.shields.io/badge/Marketplace-Live-f97316?labelColor=101013" alt="Marketplace">
+  <img src="https://img.shields.io/badge/Window%20Chrome-Mac-8b5cf6?labelColor=101013" alt="Window Chrome">
 </p>
 
 | | |
@@ -53,7 +47,7 @@
 
 | | |
 |---|---|
-| <a href="https://clashssd.github.io/uni-hub.github.io/"><svg width="200" height="28" viewBox="0 0 200 28" xmlns="http://www.w3.org/2000/svg"><rect width="52" height="28" rx="5" fill="#1a1a1f"/><rect x="52" width="148" height="28" rx="5" fill="#22d3ee"/><rect x="52" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="26" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Site</text><text x="126" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">clashssd.github.io</text></svg></a> | <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><svg width="164" height="28" viewBox="0 0 164 28" xmlns="http://www.w3.org/2000/svg"><rect width="80" height="28" rx="5" fill="#1a1a1f"/><rect x="80" width="84" height="28" rx="5" fill="#e94560"/><rect x="80" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="40" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Download</text><text x="122" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">v0.1.0</text></svg></a> |
+| <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/Site-Visit-22d3ee?labelColor=1a1a1f" alt="Site"></a> | <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Download-v0.1.0-e94560?labelColor=1a1a1f" alt="Download"></a> |
 
 <br>
 
@@ -64,25 +58,19 @@
 <table>
 <tr>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub">
-    <svg width="140" height="28" viewBox="0 0 140 28" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="28" rx="5" fill="#1a1a1f"/><rect x="64" width="76" height="28" rx="5" fill="#1a1a1f"/><rect x="64" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="32" y="17" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#f4f4f5" text-anchor="middle">uni-hub</text><text x="102" y="17" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#71717a" text-anchor="middle">the hub</text></svg>
-  </a>
+  <a href="https://github.com/clashssd/uni-hub"><img src="https://img.shields.io/badge/uni-hub-hub-1a1a1f?labelColor=0a0a0b" alt="uni-hub"></a>
   <br><br>
   <b>The hub itself</b><br>
   <sub>Mac-style chrome · 20 themes · 8 icon packs · custom fonts/icons · background editor · plugin management</sub>
 </td>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub-catalog">
-    <svg width="180" height="28" viewBox="0 0 180 28" xmlns="http://www.w3.org/2000/svg"><rect width="96" height="28" rx="5" fill="#1a1a1f"/><rect x="96" width="84" height="28" rx="5" fill="#1a1a1f"/><rect x="96" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="48" y="17" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#f4f4f5" text-anchor="middle">uni-hub-catalog</text><text x="138" y="17" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#71717a" text-anchor="middle">marketplace</text></svg>
-  </a>
+  <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://img.shields.io/badge/catalog-marketplace-1a1a1f?labelColor=0a0a0b" alt="catalog"></a>
   <br><br>
   <b>Marketplace catalog</b><br>
   <sub>catalog.json — OS-aware sections + plugin registry</sub>
 </td>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/plugins">
-    <svg width="132" height="28" viewBox="0 0 132 28" xmlns="http://www.w3.org/2000/svg"><rect width="52" height="28" rx="5" fill="#1a1a1f"/><rect x="52" width="80" height="28" rx="5" fill="#1a1a1f"/><rect x="52" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="26" y="17" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#f4f4f5" text-anchor="middle">plugins</text><text x="92" y="17" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#71717a" text-anchor="middle">registry</text></svg>
-  </a>
+  <a href="https://github.com/clashssd/plugins"><img src="https://img.shields.io/badge/plugins-registry-1a1a1f?labelColor=0a0a0b" alt="plugins"></a>
   <br><br>
   <b>Plugins</b><br>
   <sub>one directory per plugin, registered in the catalog</sub>
@@ -112,10 +100,6 @@
 ---
 
 <p align="center">
-  <a href="https://discord.com/users/clushssd" target="_blank">
-    <svg width="164" height="28" viewBox="0 0 164 28" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="28" rx="5" fill="#1a1a1f"/><rect x="60" width="104" height="28" rx="5" fill="#5865f2"/><rect x="60" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="30" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">Discord</text><text x="112" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">clushssd</text></svg>
-  </a>
-  <a href="https://github.com/clashssd" target="_blank">
-    <svg width="140" height="28" viewBox="0 0 140 28" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="28" rx="5" fill="#1a1a1f"/><rect x="64" width="76" height="28" rx="5" fill="#0a0a0b"/><rect x="64" width="1" height="28" fill="rgba(0,0,0,.25)"/><text x="32" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#f4f4f5" text-anchor="middle">GitHub</text><text x="102" y="17" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#71717a" text-anchor="middle">@clashssd</text></svg>
-  </a>
+  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=1a1a1f" alt="Discord"></a>
+  <a href="https://github.com/clashssd"><img src="https://img.shields.io/badge/GitHub-clashssd-0a0a0b?labelColor=1a1a1f" alt="GitHub"></a>
 </p>
