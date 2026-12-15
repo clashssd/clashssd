@@ -4,20 +4,20 @@
 
 &nbsp;
 
-### Cross-platform desktop tooling · Tauri + Rust
+### Cross-platform desktop tooling · Tauri + Rust · no frameworks
 
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tauri-2.x-8b5cf6?labelColor=1a1a1f" alt="Tauri">
-  <img src="https://img.shields.io/badge/Rust-2021-e94560?labelColor=1a1a1f" alt="Rust">
-  <img src="https://img.shields.io/badge/AllPlatforms-3-28c840?labelColor=1a1a1f" alt="Platforms">
+  <img src="https://img.shields.io/badge/Tauri-2.x-8b5cf6?labelColor=0a0a0b" alt="Tauri">
+  <img src="https://img.shields.io/badge/Rust-2021-e94560?labelColor=0a0a0b" alt="Rust">
+  <img src="https://img.shields.io/badge/Windows-Linux-macOS-28c840?labelColor=0a0a0b" alt="Platforms">
 </p>
 
 <p align="center">
-  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/Site-Live-22d3ee?labelColor=1a1a1f" alt="Site"></a>
-  <a href="https://github.com/clashssd/uni-hub/releases"><img src="https://img.shields.io/badge/Release-0.1.0-e94560?labelColor=1a1a1f" alt="Release"></a>
-  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=1a1a1f" alt="Discord"></a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/Docs-Site-22d3ee?labelColor=0a0a0b" alt="Site"></a>
+  <a href="https://github.com/clashssd/uni-hub/releases"><img src="https://img.shields.io/badge/Release-0.1.0-e94560?labelColor=0a0a0b" alt="Release"></a>
+  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=0a0a0b" alt="Discord"></a>
 </p>
 
 <div align="center">
@@ -26,56 +26,77 @@
 
 </div>
 
-## Featured · Uni-Hub
+---
 
-> A self-contained desktop **plugin hub** with a live OS-aware marketplace, 20 premium
-> themes, 8 icon packs, and fully-customizable window chrome. Built with **Tauri + Rust**
-> and a vanilla-JS web UI.
+## &nbsp;
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Themes-20-06b6d4?labelColor=101013" alt="Themes">
-  <img src="https://img.shields.io/badge/Icons-8-34d399?labelColor=101013" alt="Icon Packs">
-  <img src="https://img.shields.io/badge/Marketplace-Live-f97316?labelColor=101013" alt="Marketplace">
-  <img src="https://img.shields.io/badge/Chrome-Mac-8b5cf6?labelColor=101013" alt="Window Chrome">
-</p>
+### ⬢ Featured — Uni-Hub
 
-| | |
-|---|---|
-| **Themes** | 20 presets, each a full 12-color palette, with per-card reset |
-| **Icon packs** | Kubai (default, animated) · Lottie · Phosphor · Lucide · Tabler · Heroicons · Material · Custom |
-| **Backgrounds** | image / video / gradient / solid with a working opacity slider |
-| **Window chrome** | Mac-style traffic lights on the right, drag-to-move, 4-corner resize, right-click menu (opacity · chrome · radius) |
-| **Marketplace** | auto-grouped by OS section + category (Utilities, Widgets, System, OS Tools) |
-
-<br>
+> A self-contained desktop **plugin hub** with a live OS-aware marketplace, 20 premium themes,
+> 8 icon packs, and fully-customizable window chrome. Built with **Tauri + Rust** and a
+> vanilla-JS web UI.
 
 <p align="center">
-  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/View-Site-22d3ee?labelColor=1a1a1f" alt="Site"></a>
-  <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Download-0.1.0-e94560?labelColor=1a1a1f" alt="Download"></a>
+  <img src="https://img.shields.io/badge/20-theme-presets-06b6d4?labelColor=0a0a0b" alt="themes">
+  <img src="https://img.shields.io/badge/8-icon-packs-34d399?labelColor=0a0a0b" alt="icons">
+  <img src="https://img.shields.io/badge/live-marketplace-f97316?labelColor=0a0a0b" alt="marketplace">
+  <img src="https://img.shields.io/badge/custom-chrome-8b5cf6?labelColor=0a0a0b" alt="chrome">
 </p>
 
-<br>
+<p align="center">
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/View-Site-22d3ee?labelColor=0a0a0b" alt="site"></a>
+  <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Download-0.1.0-e94560?labelColor=0a0a0b" alt="download"></a>
+</p>
+
+&nbsp;
+
+<table>
+<tr>
+<td><b>Themes</b></td>
+<td>20 presets, each a full 12-color palette, with per-card reset</td>
+</tr>
+<tr>
+<td><b>Icon packs</b></td>
+<td>Kubai (default, animated) · Lottie · Phosphor · Lucide · Tabler · Heroicons · Material · Custom</td>
+</tr>
+<tr>
+<td><b>Backgrounds</b></td>
+<td>image / video / gradient / solid with a working opacity slider</td>
+</tr>
+<tr>
+<td><b>Window chrome</b></td>
+<td>Mac-style traffic lights on the right, drag-to-move, 4-corner resize, right-click menu (opacity · chrome · radius)</td>
+</tr>
+<tr>
+<td><b>Marketplace</b></td>
+<td>auto-grouped by OS section + category (Utilities, Widgets, System, OS Tools)</td>
+</tr>
+</table>
+
+&nbsp;
 
 ---
 
-## Repos
+## &nbsp;
+
+### Repos
 
 <table>
 <tr>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub"><img src="https://img.shields.io/badge/uni-hub-Core-1a1a1f?labelColor=0a0a0b" alt="uni-hub"></a>
+  <a href="https://github.com/clashssd/uni-hub"><img src="https://img.shields.io/badge/uni-hub-core-0a0a0b?labelColor=1a1a1f" alt="uni-hub"></a>
   <br><br>
   <b>The hub itself</b><br>
   <sub>Mac-style chrome · 20 themes · 8 icon packs · custom fonts/icons · background editor · plugin management</sub>
 </td>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://img.shields.io/badge/uni-hub-catalog-Data-1a1a1f?labelColor=0a0a0b" alt="catalog"></a>
+  <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://img.shields.io/badge/catalog-data-0a0a0b?labelColor=1a1a1f" alt="catalog"></a>
   <br><br>
   <b>Marketplace catalog</b><br>
   <sub>catalog.json — OS-aware sections + plugin registry</sub>
 </td>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/plugins"><img src="https://img.shields.io/badge/plugins-Registry-1a1a1f?labelColor=0a0a0b" alt="plugins"></a>
+  <a href="https://github.com/clashssd/plugins"><img src="https://img.shields.io/badge/plugins-registry-0a0a0b?labelColor=1a1a1f" alt="plugins"></a>
   <br><br>
   <b>Plugins</b><br>
   <sub>one directory per plugin, registered in the catalog</sub>
@@ -85,28 +106,22 @@
 
 ---
 
-## Quick facts
+## &nbsp;
 
-<table>
-<tr>
-<td><b>Stack</b></td><td align="left">Tauri 2 · Rust · vanilla JS web UI (no front-end build step)</td>
-</tr>
-<tr>
-<td><b>Platforms</b></td><td align="left">Windows · Linux · macOS</td>
-</tr>
-<tr>
-<td><b>Release</b></td><td align="left"><a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0">v0.1.0</a> — optimized Windows x86_64 exe</td>
-</tr>
-<tr>
-<td><b>Site</b></td><td align="left"><a href="https://clashssd.github.io/uni-hub.github.io/">clashssd.github.io/uni-hub.github.io</a></td>
-</tr>
-</table>
+### Stack &amp; facts
 
----
+| | |
+|---|---|
+| **Stack** | Tauri 2 · Rust · vanilla JS web UI (no front-end build step) |
+| **Platforms** | Windows · Linux · macOS |
+| **Release** | [v0.1.0](https://github.com/clashssd/uni-hub/releases/tag/v0.1.0) — optimized Windows x86_64 exe |
+| **Site** | [clashssd.github.io/uni-hub.github.io](https://clashssd.github.io/uni-hub.github.io/) |
+
+&nbsp;
 
 <p align="center">
-  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=1a1a1f" alt="Discord"></a>
-  <a href="https://github.com/clashssd"><img src="https://img.shields.io/badge/GitHub-clashssd-0a0a0b?labelColor=1a1a1f" alt="GitHub"></a>
+  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=0a0a0b" alt="discord"></a>
+  <a href="https://github.com/clashssd"><img src="https://img.shields.io/badge/GitHub-clashssd-0a0a0b?labelColor=0a0a0b" alt="github"></a>
 </p>
 
 <p align="center">
