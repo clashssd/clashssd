@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/site.svg" alt="Site"></a>
-  <a href="https://github.com/clashssd/uni-hub/releases"><img src="https://clashssd.github.io/uni-hub.github.io/badges/release.svg" alt="Release"></a>
+  <a href="https://github.com/clashssd/uni-hub-dist/releases"><img src="https://clashssd.github.io/uni-hub.github.io/badges/release.svg" alt="Release"></a>
   <a href="https://discord.com/users/clushssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/discord.svg" alt="Discord"></a>
 </p>
 
@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_site.svg" alt="View Site"></a>
-  <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download"></a>
+  <a href="https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.0"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download"></a>
 </p>
 
 &nbsp;
@@ -84,7 +84,7 @@
 <table>
 <tr>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_hub.svg" alt="uni-hub"></a>
+  <a href="https://github.com/clashssd/uni-hub-dist"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_hub.svg" alt="uni-hub"></a>
   <br><br>
   <b>The hub itself</b><br>
   <sub>Mac-style chrome · 20 themes · 8 icon packs · custom fonts/icons · background editor · plugin management</sub>
@@ -114,7 +114,7 @@
 |---|---|
 | **Stack** | Tauri 2 · Rust · vanilla JS web UI (no front-end build step) |
 | **Platforms** | Windows · Linux · macOS |
-| **Release** | [v0.1.0](https://github.com/clashssd/uni-hub/releases/tag/v0.1.0) — optimized Windows x86_64 exe |
+| **Release** | [v0.1.0](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.0) — optimized Windows x86_64 exe |
 | **Site** | [clashssd.github.io/uni-hub.github.io](https://clashssd.github.io/uni-hub.github.io/) |
 
 &nbsp;
