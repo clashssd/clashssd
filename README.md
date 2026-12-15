@@ -9,15 +9,15 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Tauri-2.x-8b5cf6?labelColor=0a0a0b" alt="Tauri">
-  <img src="https://img.shields.io/badge/Rust-2021-e94560?labelColor=0a0a0b" alt="Rust">
-  <img src="https://img.shields.io/badge/Windows-Linux-macOS-28c840?labelColor=0a0a0b" alt="Platforms">
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/tauri.svg" alt="Tauri 2.x"></a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/rust.svg" alt="Rust 2021"></a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/platforms.svg" alt="Win · Lin · Mac"></a>
 </p>
 
 <p align="center">
-  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/Docs-Site-22d3ee?labelColor=0a0a0b" alt="Site"></a>
-  <a href="https://github.com/clashssd/uni-hub/releases"><img src="https://img.shields.io/badge/Release-0.1.0-e94560?labelColor=0a0a0b" alt="Release"></a>
-  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=0a0a0b" alt="Discord"></a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/site.svg" alt="Site"></a>
+  <a href="https://github.com/clashssd/uni-hub/releases"><img src="https://clashssd.github.io/uni-hub.github.io/badges/release.svg" alt="Release"></a>
+  <a href="https://discord.com/users/clushssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/discord.svg" alt="Discord"></a>
 </p>
 
 <div align="center">
@@ -37,15 +37,15 @@
 > vanilla-JS web UI.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/20-theme-presets-06b6d4?labelColor=0a0a0b" alt="themes">
-  <img src="https://img.shields.io/badge/8-icon-packs-34d399?labelColor=0a0a0b" alt="icons">
-  <img src="https://img.shields.io/badge/live-marketplace-f97316?labelColor=0a0a0b" alt="marketplace">
-  <img src="https://img.shields.io/badge/custom-chrome-8b5cf6?labelColor=0a0a0b" alt="chrome">
+  <img src="https://clashssd.github.io/uni-hub.github.io/badges/themes.svg" alt="Themes 20">
+  <img src="https://clashssd.github.io/uni-hub.github.io/badges/icons.svg" alt="Icons 8">
+  <img src="https://clashssd.github.io/uni-hub.github.io/badges/marketplace.svg" alt="Marketplace Live">
+  <img src="https://clashssd.github.io/uni-hub.github.io/badges/chrome.svg" alt="Chrome Mac">
 </p>
 
 <p align="center">
-  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://img.shields.io/badge/View-Site-22d3ee?labelColor=0a0a0b" alt="site"></a>
-  <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Download-0.1.0-e94560?labelColor=0a0a0b" alt="download"></a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_site.svg" alt="View Site"></a>
+  <a href="https://github.com/clashssd/uni-hub/releases/tag/v0.1.0"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download"></a>
 </p>
 
 &nbsp;
@@ -84,19 +84,19 @@
 <table>
 <tr>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub"><img src="https://img.shields.io/badge/uni-hub-core-0a0a0b?labelColor=1a1a1f" alt="uni-hub"></a>
+  <a href="https://github.com/clashssd/uni-hub"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_hub.svg" alt="uni-hub"></a>
   <br><br>
   <b>The hub itself</b><br>
   <sub>Mac-style chrome · 20 themes · 8 icon packs · custom fonts/icons · background editor · plugin management</sub>
 </td>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://img.shields.io/badge/catalog-data-0a0a0b?labelColor=1a1a1f" alt="catalog"></a>
+  <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_catalog.svg" alt="catalog"></a>
   <br><br>
   <b>Marketplace catalog</b><br>
   <sub>catalog.json — OS-aware sections + plugin registry</sub>
 </td>
 <td align="center" width="33%">
-  <a href="https://github.com/clashssd/plugins"><img src="https://img.shields.io/badge/plugins-registry-0a0a0b?labelColor=1a1a1f" alt="plugins"></a>
+  <a href="https://github.com/clashssd/plugins"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_plugins.svg" alt="plugins"></a>
   <br><br>
   <b>Plugins</b><br>
   <sub>one directory per plugin, registered in the catalog</sub>
@@ -120,8 +120,8 @@
 &nbsp;
 
 <p align="center">
-  <a href="https://discord.com/users/clushssd"><img src="https://img.shields.io/badge/Discord-clushssd-5865f2?labelColor=0a0a0b" alt="discord"></a>
-  <a href="https://github.com/clashssd"><img src="https://img.shields.io/badge/GitHub-clashssd-0a0a0b?labelColor=0a0a0b" alt="github"></a>
+  <a href="https://discord.com/users/clushssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/footer_discord.svg" alt="Discord"></a>
+  <a href="https://github.com/clashssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/footer_github.svg" alt="GitHub"></a>
 </p>
 
 <p align="center">
