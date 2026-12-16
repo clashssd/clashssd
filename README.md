@@ -45,7 +45,7 @@
 
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_site.svg" alt="View Site"></a>
-  <a href="https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.0"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download"></a>
+  <a href="https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.1"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download"></a>
 </p>
 
 &nbsp;
@@ -114,7 +114,7 @@
 |---|---|
 | **Stack** | Tauri 2 · Rust · vanilla JS web UI (no front-end build step) |
 | **Platforms** | Windows · Linux · macOS |
-| **Release** | [v0.1.0](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.0) — optimized Windows x86_64 exe |
+| **Release** | [v0.1.1](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.1) — optimized Windows x86_64 exe |
 | **Site** | [clashssd.github.io/uni-hub.github.io](https://clashssd.github.io/uni-hub.github.io/) |
 
 &nbsp;
