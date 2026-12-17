@@ -17,6 +17,7 @@
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/site.svg" alt="Site"></a>
   <a href="https://github.com/clashssd/uni-hub-dist/releases"><img src="https://clashssd.github.io/uni-hub.github.io/badges/release.svg" alt="Release"></a>
+  <a href="https://www.youtube.com/@clashsssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/youtube.svg" alt="YouTube"></a>
   <a href="https://discord.com/users/clushssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/discord.svg" alt="Discord"></a>
 </p>
 
