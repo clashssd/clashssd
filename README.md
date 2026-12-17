@@ -4,14 +4,14 @@
 
 &nbsp;
 
-### Cross-platform desktop tooling · Tauri + Rust · no frameworks
+### Windows desktop tooling · Tauri + Rust · no frameworks
 
 </div>
 
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/tauri.svg" alt="Tauri 2.x"></a>
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/rust.svg" alt="Rust 2021"></a>
-  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/platforms.svg" alt="Win · Lin · Mac"></a>
+  <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/platforms.svg" alt="Windows x64"></a>
 </p>
 
 <p align="center">
@@ -113,7 +113,7 @@
 | | |
 |---|---|
 | **Stack** | Tauri 2 · Rust · vanilla JS web UI (no front-end build step) |
-| **Platforms** | Windows · Linux · macOS |
+| **Platform** | Windows 10 / 11, x86_64 |
 | **Release** | [v0.1.2](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.2) - optimized Windows x86_64 exe |
 | **Site** | [clashssd.github.io/uni-hub.github.io](https://clashssd.github.io/uni-hub.github.io/) |
 
