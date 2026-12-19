@@ -31,7 +31,7 @@
 
 ## &nbsp;
 
-### в¬ў Featured вЂ” Uni-Hub
+###  Featured  Uni-Hub
 
 > A self-contained desktop **plugin hub** with a live OS-aware marketplace, 10 curated themes
 > (each with a matching window style), 8 icon packs, and fully-customizable window chrome.
