@@ -4,7 +4,7 @@
 
 &nbsp;
 
-### Windows desktop tooling В· Tauri + Rust В· no frameworks
+### Windows desktop tooling · Tauri + Rust · no frameworks
 
 </div>
 
@@ -58,19 +58,19 @@
 </tr>
 <tr>
 <td><b>Icon packs</b></td>
-<td>Kubai (default, animated) В· Lottie В· Phosphor В· Lucide В· Tabler В· Heroicons В· Material В· Pulse В· Orbit В· Morph В· Flux В· Glyph В· Custom</td>
+<td>Kubai (default, animated) · Lottie · Phosphor · Lucide · Tabler · Heroicons · Material · Pulse · Orbit · Morph · Flux · Glyph · Custom</td>
 </tr>
 <tr>
 <td><b>Window styles</b></td>
-<td>10 styles В· 12 window themes В· 14 button styles</td>
+<td>10 styles · 12 window themes · 14 button styles</td>
 </tr>
 <tr>
 <td><b>Backgrounds</b></td>
-<td>image / video / gradient / solid with a working opacity slider вЂ” local files supported</td>
+<td>image / video / gradient / solid with a working opacity slider —” local files supported</td>
 </tr>
 <tr>
 <td><b>Window chrome</b></td>
-<td>Mac-style traffic lights, drag-to-move, 4-corner resize, right-click menu (opacity В· chrome В· radius В· style)</td>
+<td>Mac-style traffic lights, drag-to-move, 4-corner resize, right-click menu (opacity · chrome · radius · style)</td>
 </tr>
 <tr>
 <td><b>Marketplace</b></td>
@@ -82,7 +82,7 @@
 </tr>
 <tr>
 <td><b>Self updates</b></td>
-<td>built-in "Updates &amp; About us" page вЂ” check for new releases, download the latest exe, verify SHA-256, launch new + remove old in one click</td>
+<td>built-in "Updates &amp; About us" page —” check for new releases, download the latest exe, verify SHA-256, launch new + remove old in one click</td>
 </tr>
 </table>
 
@@ -100,13 +100,13 @@
   <a href="https://github.com/clashssd/uni-hub-dist"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_hub.svg" alt="uni-hub"></a>
   <br><br>
   <b>The hub itself</b><br>
-  <sub>Mac-style chrome В· 35 themes В· 14 icon packs В· self updates В· marketplace В· plugin dashboard</sub>
+  <sub>Mac-style chrome · 35 themes · 14 icon packs · self updates · marketplace · plugin dashboard</sub>
 </td>
 <td align="center" width="33%">
   <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_catalog.svg" alt="catalog"></a>
   <br><br>
   <b>Marketplace catalog</b><br>
-  <sub>catalog.json вЂ” OS-aware sections + plugin registry, SHA-256 pinned</sub>
+  <sub>catalog.json —” OS-aware sections + plugin registry, SHA-256 pinned</sub>
 </td>
 <td align="center" width="33%">
   <a href="https://github.com/clashssd/plugins"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_plugins.svg" alt="plugins"></a>
@@ -125,9 +125,9 @@
 
 | | |
 |---|---|
-| **Stack** | Tauri 2 В· Rust В· vanilla JS web UI (no front-end build step) |
+| **Stack** | Tauri 2 · Rust · vanilla JS web UI (no front-end build step) |
 | **Platform** | Windows 10 / 11, x86_64 |
-| **Release** | [v0.1.4](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.4) вЂ” optimized Windows x86_64 exe |
+| **Release** | [v0.1.4](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.4) —” optimized Windows x86_64 exe |
 | **Site** | [clashssd.github.io/uni-hub.github.io](https://clashssd.github.io/uni-hub.github.io/) |
 
 &nbsp;
@@ -138,5 +138,5 @@
 </p>
 
 <p align="center">
-  <sub>Built with Tauri 2 В· Rust В· vanilla JS вЂ” no frameworks, no build step on the front-end.</sub>
+  <sub>Built with Tauri 2 · Rust · vanilla JS —” no frameworks, no build step on the front-end.</sub>
 </p>
