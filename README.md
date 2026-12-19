@@ -16,9 +16,9 @@
 
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/site.svg" alt="Site"></a>
-  <a href="https://github.com/clashssd/uni-hub-dist/releases"><img src="https://clashssd.github.io/uni-hub.github.io/badges/release.svg" alt="Release"></a>
+  <a href="https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.4"><img src="https://clashssd.github.io/uni-hub.github.io/badges/release.svg" alt="Release v0.1.4"></a>
   <a href="https://www.youtube.com/@clashsssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/youtube.svg" alt="YouTube"></a>
-  <a href="https://discord.gg/QP52YnSgR"><img src="https://clashssd.github.io/uni-hub.github.io/badges/discord.svg" alt="Discord"></a>
+  <a href="https://discord.gg/mkfDpHCFe5"><img src="https://clashssd.github.io/uni-hub.github.io/badges/discord.svg" alt="Discord"></a>
 </p>
 
 <div align="center">
@@ -33,20 +33,20 @@
 
 ###  Featured  Uni-Hub
 
-> A self-contained desktop **plugin hub** with a live OS-aware marketplace, 10 curated themes
-> (each with a matching window style), 8 icon packs, and fully-customizable window chrome.
-> Built with **Tauri + Rust** and a vanilla-JS web UI.
+> A self-contained desktop **plugin hub** with a live OS-aware marketplace, 35 theme presets
+> (each with a matching window style), 14 animated icon packs, fully-customizable window chrome,
+> and built-in self-updates. Built with **Tauri + Rust** and a vanilla-JS web UI.
 
 <p align="center">
-  <img src="https://clashssd.github.io/uni-hub.github.io/badges/themes.svg" alt="Themes 10">
-  <img src="https://clashssd.github.io/uni-hub.github.io/badges/icons.svg" alt="Icons 8">
+  <img src="https://clashssd.github.io/uni-hub.github.io/badges/themes.svg" alt="Themes 35">
+  <img src="https://clashssd.github.io/uni-hub.github.io/badges/icons.svg" alt="Icons 14">
   <img src="https://clashssd.github.io/uni-hub.github.io/badges/marketplace.svg" alt="Marketplace Live">
   <img src="https://clashssd.github.io/uni-hub.github.io/badges/chrome.svg" alt="Chrome Mac">
 </p>
 
 <p align="center">
   <a href="https://clashssd.github.io/uni-hub.github.io/"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_site.svg" alt="View Site"></a>
-  <a href="https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.3"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download"></a>
+  <a href="https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.4"><img src="https://clashssd.github.io/uni-hub.github.io/badges/cta_download.svg" alt="Download v0.1.4"></a>
 </p>
 
 &nbsp;
@@ -54,11 +54,15 @@
 <table>
 <tr>
 <td><b>Themes</b></td>
-<td>10 curated presets, each a full 13-color palette with matching window style (default В· plastic В· glass В· 3d В· flat)</td>
+<td>35 curated presets, each a full 13-color palette with matching window style</td>
 </tr>
 <tr>
 <td><b>Icon packs</b></td>
-<td>Kubai (default, animated) В· Lottie В· Phosphor В· Lucide В· Tabler В· Heroicons В· Material В· Custom</td>
+<td>Kubai (default, animated) В· Lottie В· Phosphor В· Lucide В· Tabler В· Heroicons В· Material В· Pulse В· Orbit В· Morph В· Flux В· Glyph В· Custom</td>
+</tr>
+<tr>
+<td><b>Window styles</b></td>
+<td>10 styles В· 12 window themes В· 14 button styles</td>
 </tr>
 <tr>
 <td><b>Backgrounds</b></td>
@@ -70,11 +74,15 @@
 </tr>
 <tr>
 <td><b>Marketplace</b></td>
-<td>auto-grouped by OS section + category (Utilities, Widgets, System, OS Tools)</td>
+<td>auto-grouped by OS section + category (Utilities, Widgets, System, OS Tools), in-tab browsing</td>
 </tr>
 <tr>
 <td><b>Plugins</b></td>
 <td>live dashboard with auto-refresh, per-panel maximize/refresh, auto-start on launch, safe uninstall (data kept)</td>
+</tr>
+<tr>
+<td><b>Self updates</b></td>
+<td>built-in "Updates &amp; About us" page вЂ” check for new releases, download the latest exe, verify SHA-256, launch new + remove old in one click</td>
 </tr>
 </table>
 
@@ -92,7 +100,7 @@
   <a href="https://github.com/clashssd/uni-hub-dist"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_hub.svg" alt="uni-hub"></a>
   <br><br>
   <b>The hub itself</b><br>
-  <sub>Mac-style chrome В· 10 themes В· 8 icon packs В· background editor В· marketplace В· plugin dashboard</sub>
+  <sub>Mac-style chrome В· 35 themes В· 14 icon packs В· self updates В· marketplace В· plugin dashboard</sub>
 </td>
 <td align="center" width="33%">
   <a href="https://github.com/clashssd/uni-hub-catalog"><img src="https://clashssd.github.io/uni-hub.github.io/badges/repo_catalog.svg" alt="catalog"></a>
@@ -119,13 +127,13 @@
 |---|---|
 | **Stack** | Tauri 2 В· Rust В· vanilla JS web UI (no front-end build step) |
 | **Platform** | Windows 10 / 11, x86_64 |
-| **Release** | [v0.1.3](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.3) вЂ” optimized Windows x86_64 exe |
+| **Release** | [v0.1.4](https://github.com/clashssd/uni-hub-dist/releases/tag/v0.1.4) вЂ” optimized Windows x86_64 exe |
 | **Site** | [clashssd.github.io/uni-hub.github.io](https://clashssd.github.io/uni-hub.github.io/) |
 
 &nbsp;
 
 <p align="center">
-  <a href="https://discord.gg/QP52YnSgR"><img src="https://clashssd.github.io/uni-hub.github.io/badges/footer_discord.svg" alt="Discord"></a>
+  <a href="https://discord.gg/mkfDpHCFe5"><img src="https://clashssd.github.io/uni-hub.github.io/badges/footer_discord.svg" alt="Discord"></a>
   <a href="https://github.com/clashssd"><img src="https://clashssd.github.io/uni-hub.github.io/badges/footer_github.svg" alt="GitHub"></a>
 </p>
 
